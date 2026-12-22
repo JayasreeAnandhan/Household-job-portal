@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Household-job-portal
+Household Job Portal connects people in Chennai with trusted household workers like cooks, housemaids, babysitters, nurses, drivers, and gardeners. Users can easily explore profiles and find the right workers based on their needs.
+>>>>>>> f61d39fc5ff0d4e8ed5132fd01460f94d598b06b
