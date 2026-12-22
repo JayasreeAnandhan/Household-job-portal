@@ -1,21 +1,56 @@
-<<<<<<< HEAD
-# React + Vite
+# Household Job Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+Household Job Portal is a web application that connects people in Chennai with household workers such as cooks, housemaids, babysitters, home nurses, drivers, and gardeners. Users can explore worker profiles and find suitable workers based on their needs.
 
-Currently, two official plugins are available:
+## Features
+- User Registration and Login
+- Six Household Worker Categories
+- View Worker Profiles
+- Search and Filter Workers
+- Responsive Design
+- Easy Navigation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+- React Router
 
-## React Compiler
+## Worker Categories
+1. Cook
+2. House Maid
+3. Babysitter
+4. Home Nurse
+5. Driver
+6. Gardener
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation and Setup
 
-## Expanding the ESLint configuration
+1. Clone the repository:
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Household-job-portal
-Household Job Portal connects people in Chennai with trusted household workers like cooks, housemaids, babysitters, nurses, drivers, and gardeners. Users can easily explore profiles and find the right workers based on their needs.
->>>>>>> f61d39fc5ff0d4e8ed5132fd01460f94d598b06b
+2. Open the project folder:
+   ```bash
+   cd YOUR_PROJECT_FOLDER
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Project Goal
+To make finding trusted household workers simple, convenient, and accessible.
+
+
